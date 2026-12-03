@@ -92,13 +92,14 @@ body {
 }
 
 .hero-text {
-    font-size: 1.8rem;
-    line-height: 1.6;
-    color: #fff;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #d0d0d0;
     max-width: 900px;
     margin: 0 auto;
-    font-weight: 300;
+    font-weight: 400;
     letter-spacing: 0.5px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 /* Models Showcase */
