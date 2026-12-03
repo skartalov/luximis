@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LUXIMIS - Дизайнерски Осветителни Тела LOFT</title>
+    <title>LUXIMIS - Дизайнерски Осветителни Тела</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -13,55 +13,22 @@
             <div class="logo">LUXIMIS</div>
             <ul class="nav-links">
                 <li><a href="#home">Начало</a></li>
-                <li><a href="#about">За нас</a></li>
                 <li><a href="#products">Колекция</a></li>
                 <li><a href="#contact">Контакт</a></li>
             </ul>
         </div>
     </nav>
 
-    <!-- Hero Section -->
+    <!-- Hero Section with Featured Image -->
     <section id="home" class="hero">
-        <div class="hero-content">
-            <h1>LUXIMIS</h1>
-            <p class="subtitle">Дизайнерски Осветителни Тела</p>
-            <p class="tagline">Индустриален LOFT стил • Премиум Качество • Съвършен Дизайн</p>
-            <button class="cta-button" onclick="document.getElementById('products').scrollIntoView({behavior: 'smooth'})">Разгледай Колекцията</button>
+        <div class="hero-image">
+            <img src="images/products/model2-3.png" alt="LUXIMIS Model 2">
         </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <h2>За LUXIMIS</h2>
-            <div class="about-content">
-                <p>
-                    LUXIMIS е синоним на дизайнерските осветителни тела в индустриален LOFT стил. 
-                    Всяко осветително тяло е създадено с внимание към детайлите и премиум качество, 
-                    предназначено да превърне всяко пространство в произведение на изкуството.
-                </p>
-                <p>
-                    Нашите осветители съчетават брутална естетика на индустриалния стил с авангардния дизайн, 
-                    създавайки уникална атмосфера в жилища, офиси и търговски пространства.
-                </p>
-                <div class="features-highlight">
-                    <div class="highlight-item">
-                        <span class="icon">🎨</span>
-                        <span class="text">Авангарден Дизайн</span>
-                    </div>
-                    <div class="highlight-item">
-                        <span class="icon">⚡</span>
-                        <span class="text">LED Технология</span>
-                    </div>
-                    <div class="highlight-item">
-                        <span class="icon">🏗️</span>
-                        <span class="text">Индустриален LOFT</span>
-                    </div>
-                    <div class="highlight-item">
-                        <span class="icon">✨</span>
-                        <span class="text">Премиум Материали</span>
-                    </div>
-                </div>
+        <div class="hero-overlay">
+            <div class="hero-content">
+                <h1>LUXIMIS</h1>
+                <p class="subtitle">Дизайнерски Осветителни Тела</p>
+                <p class="tagline">Индустриален LOFT Стил</p>
             </div>
         </div>
     </section>
@@ -69,102 +36,43 @@
     <!-- Products Section -->
     <section id="products" class="products">
         <div class="container">
-            <h2>Наша Колекция</h2>
-            <p class="section-subtitle">Всеки модел е уникален и изразява индивидуалния стил на индустриалния дизайн</p>
+            <h2 class="section-title">Колекция</h2>
+            
+            <div class="products-grid">
+                <!-- Model 1 -->
+                <div class="product-model">
+                    <div class="product-header">
+                        <h3>Model 1</h3>
+                    </div>
+                    <div class="gallery">
+                        <div class="gallery-main">
+                            <img id="model1-main" src="images/products/model1-1.png" alt="Model 1">
+                        </div>
+                        <div class="gallery-thumbs">
+                            <img src="images/products/model1-1.png" alt="Model 1-1" onclick="changeImage('model1-main', this.src)">
+                            <img src="images/products/model1-2.png" alt="Model 1-2" onclick="changeImage('model1-main', this.src)">
+                            <img src="images/products/model1-3.png" alt="Model 1-3" onclick="changeImage('model1-main', this.src)">
+                        </div>
+                    </div>
+                    <p class="product-description">Класична форма с елегантен индустриален дизайн.</p>
+                </div>
 
-            <!-- Model 1 -->
-            <div class="product-model">
-                <div class="model-header">
-                    <h3>Модел 1 - Классически LOFT Pendant</h3>
-                    <p class="model-description">
-                        Елегантна и функционална визия. Този модел е идеален за офиси, кухни и хол пространства. 
-                        Съчетава строгата линия на индустриалния стил с модерния дизайн.
-                    </p>
-                </div>
-                <div class="gallery-grid">
-                    <div class="gallery-item">
-                        <img src="images/products/model1-1.png" alt="Модел 1 - Изглед 1">
-                        <span class="gallery-label">Технически Чертеж</span>
+                <!-- Model 2 -->
+                <div class="product-model">
+                    <div class="product-header">
+                        <h3>Model 2</h3>
                     </div>
-                    <div class="gallery-item">
-                        <img src="images/products/model1-2.png" alt="Модел 1 - Изглед 2">
-                        <span class="gallery-label">Офис Инсталация</span>
+                    <div class="gallery">
+                        <div class="gallery-main">
+                            <img id="model2-main" src="images/products/model2-1.png" alt="Model 2">
+                        </div>
+                        <div class="gallery-thumbs">
+                            <img src="images/products/model2-1.png" alt="Model 2-1" onclick="changeImage('model2-main', this.src)">
+                            <img src="images/products/model2-2.png" alt="Model 2-2" onclick="changeImage('model2-main', this.src)">
+                            <img src="images/products/model2-3.png" alt="Model 2-3" onclick="changeImage('model2-main', this.src)">
+                        </div>
                     </div>
-                    <div class="gallery-item">
-                        <img src="images/products/model1-3.png" alt="Модел 1 - Изглед 3">
-                        <span class="gallery-label">Технически Чертеж</span>
-                    </div>
-                    <div class="gallery-item">
-                        <img src="images/products/model1-4.png" alt="Модел 1 - Изглед 4">
-                        <span class="gallery-label">Детайлен Дизайн</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Model 2 -->
-            <div class="product-model">
-                <div class="model-header">
-                    <h3>Модел 2 - Linear LOFT Strip</h3>
-                    <p class="model-description">
-                        Линеарен и минималистичен дизайн. Перфектен за дълги работни плотове, кухненски остров 
-                        или декоративно осветление на архитектурни елементи. Пълна интеграция с индустриално пространство.
-                    </p>
-                </div>
-                <div class="gallery-grid">
-                    <div class="gallery-item">
-                        <img src="images/products/model2-1.png" alt="Модел 2 - Изглед 1">
-                        <span class="gallery-label">Технически Чертеж</span>
-                    </div>
-                    <div class="gallery-item">
-                        <img src="images/products/model2-2.png" alt="Модел 2 - Изглед 2">
-                        <span class="gallery-label">Кафене LOFT</span>
-                    </div>
-                    <div class="gallery-item">
-                        <img src="images/products/model2-3.png" alt="Модел 2 - Изглед 3">
-                        <span class="gallery-label">Интимна Настройка</span>
-                    </div>
-                    <div class="gallery-item">
-                        <img src="images/products/model2-4.png" alt="Модел 2 - Изглед 4">
-                        <span class="gallery-label">Намален Поглед</span>
-                    </div>
-                    <div class="gallery-item">
-                        <img src="images/products/model2-5.png" alt="Модел 2 - Изглед 5">
-                        <span class="gallery-label">LOFT Индустриален Пространство</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Future Models Placeholder -->
-            <div class="coming-soon">
-                <p>🔜 Още модели идват скоро...</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Features Section -->
-    <section id="features" class="features">
-        <div class="container">
-            <h2>Защо Да Изберете LUXIMIS?</h2>
-            <div class="features-grid">
-                <div class="feature-item">
-                    <div class="feature-icon">🎨</div>
-                    <h3>Дизайнерско Мастерство</h3>
-                    <p>Всяко осветително тяло е създадено от опитни дизайнери с дълбоко разбиране на LOFT естетиката.</p>
-                </div>
-                <div class="feature-item">
-                    <div class="feature-icon">💡</div>
-                    <h3>LED Енергия</h3>
-                    <p>Съвместими с модерната LED технология за намалена консумация на енергия и дълга жизненост.</p>
-                </div>
-                <div class="feature-item">
-                    <div class="feature-icon">🔧</div>
-                    <h3>Лесна Монтаж</h3>
-                    <p>Прости монтажни системи и подробни инструкции за бърза и безпроблемна инсталация.</p>
-                </div>
-                <div class="feature-item">
-                    <div class="feature-icon">⭐</div>
-                    <h3>5 Години Гаранция</h3>
-                    <p>Всеобхватна гарантия и професионална подкрепа от нашия отдел. Вашето доверие е наша приоритет.</p>
+                    <p class="product-description">Модерна геометрия с авангарден вид.</p>
                 </div>
             </div>
         </div>
@@ -173,11 +81,10 @@
     <!-- Contact Section -->
     <section id="contact" class="contact">
         <div class="container">
-            <h2>Свържете се с Нас</h2>
-            <p>Интересувате се от нашите осветители? Свържете се за поръчки, индивидуални решения или повече информация.</p>
-            <div class="contact-info">
-                <p><strong>Email:</strong> <a href="mailto:info@luximis.com">info@luximis.com</a></p>
-                <p><strong>Телефон:</strong> <a href="tel:+1234567890">+1 (234) 567-890</a></p>
+            <h2 class="section-title">Контакт</h2>
+            <div class="contact-content">
+                <p>За информация и поръчки свържете се с нас.</p>
+                <a href="mailto:info@luximis.com" class="contact-button">Напишете ни</a>
             </div>
         </div>
     </section>
@@ -185,8 +92,25 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2026 LUXIMIS. Всички права запазени. Дизайнерски осветители в индустриален LOFT стил.</p>
+            <p>&copy; 2024 LUXIMIS. Всички права запазени.</p>
         </div>
     </footer>
+
+    <script>
+        function changeImage(elementId, newSrc) {
+            document.getElementById(elementId).src = newSrc;
+        }
+
+        // Smooth scroll for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+    </script>
 </body>
 </html>
