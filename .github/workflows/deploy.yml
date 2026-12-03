@@ -18,10 +18,6 @@ jobs:
       pages: write
       id-token: write
 
-    concurrency:
-      group: "pages"
-      cancel-in-progress: false
-
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -32,11 +28,20 @@ jobs:
 
       - name: Setup Pages
         uses: actions/configure-pages@v4
+        with:
+          enablement: true
+          static_site_generator: next
+
+      - name: Build and Deploy
+        run: |
+          echo "Building LUXIMIS website..."
+          mkdir -p _site
+          cp -r . _site/ || true
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: '.'
+          path: '_site'
 
       - name: Deploy to GitHub Pages
         id: deployment
