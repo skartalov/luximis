@@ -10,10 +10,10 @@
     <!-- Navigation -->
     <nav class="navbar">
         <div class="container navbar-content">
-            <div class="logo">LUXIMIS</div>
+            <a href="javascript:showPage('home-page')" class="logo">LUXIMIS</a>
             <ul class="nav-links">
-                <li><a href="index.html">НАЧАЛО</a></li>
-                <li><a href="#contact">КОНТАКТ</a></li>
+                <li><a href="javascript:showPage('home-page')">НАЧАЛО</a></li>
+                <li><a href="javascript:showPage('contact-page')">КОНТАКТ</a></li>
             </ul>
         </div>
     </nav>
@@ -36,7 +36,7 @@
                 </div>
 
                 <div class="model-card" onclick="openModel(2)">
-                    <img src="images/products/model2-2.png" alt="Model 2">
+                    <img src="images/products/model2-3.png" alt="Model 2">
                     <div class="model-overlay">
                         <h3>Model 2</h3>
                     </div>
@@ -49,7 +49,6 @@
     <div id="model1-page" class="page">
         <section class="model-detail">
             <div class="model-header">
-                <a href="javascript:showPage('home-page')" class="back-link">← Назад</a>
                 <h2>Model 1</h2>
             </div>
 
@@ -75,7 +74,6 @@
     <div id="model2-page" class="page">
         <section class="model-detail">
             <div class="model-header">
-                <a href="javascript:showPage('home-page')" class="back-link">← Назад</a>
                 <h2>Model 2</h2>
             </div>
 
@@ -97,25 +95,27 @@
         </section>
     </div>
 
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="container contact-content">
-            <h2>Свържете се с нас</h2>
-            
-            <div class="contact-info">
-                <div class="contact-item">
-                    <span class="contact-label">Email:</span>
-                    <a href="mailto:luximis@abv.bg" class="contact-link">luximis@abv.bg</a>
+    <!-- Contact Page -->
+    <div id="contact-page" class="page">
+        <section class="contact">
+            <div class="container contact-content">
+                <h2>Свържете се с нас</h2>
+                
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span class="contact-label">Email:</span>
+                        <a href="mailto:luximis@abv.bg" class="contact-link">luximis@abv.bg</a>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">Телефон:</span>
+                        <a href="tel:+359888600595" class="contact-link">+359 888 600 595</a>
+                    </div>
                 </div>
-                <div class="contact-item">
-                    <span class="contact-label">Телефон:</span>
-                    <a href="tel:+359888600595" class="contact-link">+359 888 600 595</a>
-                </div>
-            </div>
 
-            <a href="mailto:luximis@abv.bg" class="btn-primary">ИЗПРАТИ ЗАПИТВАНЕ</a>
-        </div>
-    </section>
+                <a href="mailto:luximis@abv.bg" class="btn-primary">ИЗПРАТИ ЗАПИТВАНЕ</a>
+            </div>
+        </section>
+    </div>
 
     <!-- Footer -->
     <footer class="footer">
