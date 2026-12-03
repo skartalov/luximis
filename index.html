@@ -9,70 +9,101 @@
 <body>
     <!-- Navigation -->
     <nav class="navbar">
-        <div class="container">
-            <div class="logo">LUXIMIS</div>
+        <div class="container navbar-content">
+            <div class="logo">LUXIMIS <span class="tagline-nav">CNC ROUTER</span></div>
             <ul class="nav-links">
-                <li><a href="#home">Начало</a></li>
-                <li><a href="#products">Колекция</a></li>
-                <li><a href="#contact">Контакт</a></li>
+                <li><a href="#home">НАЧАЛО</a></li>
+                <li><a href="#model1">MODEL 1</a></li>
+                <li><a href="#model2">MODEL 2</a></li>
+                <li><a href="#contact">КОНТАКТ</a></li>
             </ul>
         </div>
     </nav>
 
-    <!-- Hero Section with Featured Image -->
+    <!-- Hero Section -->
     <section id="home" class="hero">
-        <div class="hero-image">
-            <img src="images/products/model2-3.png" alt="LUXIMIS Model 2">
+        <div class="hero-left">
+            <div class="breadcrumb">▸ LUXIMIS • ДИЗАЙНЕРСКИ ТЕЛА • LOFT</div>
+            <h1 class="hero-title">Осветителни тела, <span class="accent">които превръщат идеите в прецизен продукт</span>.</h1>
+            <div class="hero-description">
+                <p>Проектираме и производиме дизайнерски осветителни тела в индустриален LOFT стил — за малки работилници и ателиета, и за индустриални производствени линии. Стабилна механика, модерна електроника, интуитивен софтуер.</p>
+            </div>
+            <div class="hero-buttons">
+                <a href="#model1" class="btn-primary">РАЗГЛЕДАЙ ПОВЕЧЕ</a>
+                <a href="#contact" class="btn-secondary">СВЪРЖИ СЕ</a>
+            </div>
+            <div class="hero-specs">
+                <div class="spec">1500 × 1200 MM</div>
+                <div class="spec">XYZ</div>
+                <div class="spec">45W</div>
+            </div>
         </div>
-        <div class="hero-overlay">
-            <div class="hero-content">
-                <h1>LUXIMIS</h1>
-                <p class="subtitle">Дизайнерски Осветителни Тела</p>
-                <p class="tagline">Индустриален LOFT Стил</p>
+        <div class="hero-right">
+            <img src="images/products/model2-3.png" alt="LUXIMIS Model 2 Featured">
+        </div>
+    </section>
+
+    <!-- Model 1 Section -->
+    <section id="model1" class="model-section">
+        <div class="model-container">
+            <div class="model-left">
+                <img src="images/products/model1-1.png" alt="LUXIMIS Model 1">
+            </div>
+            <div class="model-right">
+                <div class="breadcrumb">▸ МОДЕЛ 1</div>
+                <h2 class="model-title">Model <span class="accent">1</span></h2>
+                <p class="model-description">Класична елегантна форма за помещения с индустриален дизайн. Идеална за офиси, артистични студия и модерни жилища.</p>
+                <div class="model-features">
+                    <div class="feature-item">
+                        <span class="feature-label">ДИЗАЙН</span>
+                        <span class="feature-value">Брутално минималистичен</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-label">МОНТАЖ</span>
+                        <span class="feature-value">Таванов или стенен</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-label">МАТЕРИАЛ</span>
+                        <span class="feature-value">Метал + индустриално стъкло</span>
+                    </div>
+                </div>
+                <div class="gallery-thumbs-model">
+                    <img src="images/products/model1-1.png" alt="Model 1-1" onclick="changeModelImage('model1-main', this.src)">
+                    <img src="images/products/model1-2.png" alt="Model 1-2" onclick="changeModelImage('model1-main', this.src)">
+                    <img src="images/products/model1-3.png" alt="Model 1-3" onclick="changeModelImage('model1-main', this.src)">
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- Products Section -->
-    <section id="products" class="products">
-        <div class="container">
-            <h2 class="section-title">Колекция</h2>
-            
-            <div class="products-grid">
-                <!-- Model 1 -->
-                <div class="product-model">
-                    <div class="product-header">
-                        <h3>Model 1</h3>
+    <!-- Model 2 Section -->
+    <section id="model2" class="model-section alternate">
+        <div class="model-container">
+            <div class="model-left">
+                <img src="images/products/model2-1.png" alt="LUXIMIS Model 2">
+            </div>
+            <div class="model-right">
+                <div class="breadcrumb">▸ МОДЕЛ 2</div>
+                <h2 class="model-title">Model <span class="accent">2</span></h2>
+                <p class="model-description">Авангарден геометричен дизайн за съвременни интериори. Перфектна за галерии, лобита и експериментални пространства.</p>
+                <div class="model-features">
+                    <div class="feature-item">
+                        <span class="feature-label">ДИЗАЙН</span>
+                        <span class="feature-value">Авангарден геометричен</span>
                     </div>
-                    <div class="gallery">
-                        <div class="gallery-main">
-                            <img id="model1-main" src="images/products/model1-1.png" alt="Model 1">
-                        </div>
-                        <div class="gallery-thumbs">
-                            <img src="images/products/model1-1.png" alt="Model 1-1" onclick="changeImage('model1-main', this.src)">
-                            <img src="images/products/model1-2.png" alt="Model 1-2" onclick="changeImage('model1-main', this.src)">
-                            <img src="images/products/model1-3.png" alt="Model 1-3" onclick="changeImage('model1-main', this.src)">
-                        </div>
+                    <div class="feature-item">
+                        <span class="feature-label">МОНТАЖ</span>
+                        <span class="feature-value">Таванов, стенен или подов</span>
                     </div>
-                    <p class="product-description">Класична форма с елегантен индустриален дизайн.</p>
+                    <div class="feature-item">
+                        <span class="feature-label">МАТЕРИАЛ</span>
+                        <span class="feature-value">Метал + специално стъкло</span>
+                    </div>
                 </div>
-
-                <!-- Model 2 -->
-                <div class="product-model">
-                    <div class="product-header">
-                        <h3>Model 2</h3>
-                    </div>
-                    <div class="gallery">
-                        <div class="gallery-main">
-                            <img id="model2-main" src="images/products/model2-1.png" alt="Model 2">
-                        </div>
-                        <div class="gallery-thumbs">
-                            <img src="images/products/model2-1.png" alt="Model 2-1" onclick="changeImage('model2-main', this.src)">
-                            <img src="images/products/model2-2.png" alt="Model 2-2" onclick="changeImage('model2-main', this.src)">
-                            <img src="images/products/model2-3.png" alt="Model 2-3" onclick="changeImage('model2-main', this.src)">
-                        </div>
-                    </div>
-                    <p class="product-description">Модерна геометрия с авангарден вид.</p>
+                <div class="gallery-thumbs-model">
+                    <img src="images/products/model2-1.png" alt="Model 2-1" onclick="changeModelImage('model2-main', this.src)">
+                    <img src="images/products/model2-2.png" alt="Model 2-2" onclick="changeModelImage('model2-main', this.src)">
+                    <img src="images/products/model2-3.png" alt="Model 2-3" onclick="changeModelImage('model2-main', this.src)">
                 </div>
             </div>
         </div>
@@ -80,12 +111,10 @@
 
     <!-- Contact Section -->
     <section id="contact" class="contact">
-        <div class="container">
-            <h2 class="section-title">Контакт</h2>
-            <div class="contact-content">
-                <p>За информация и поръчки свържете се с нас.</p>
-                <a href="mailto:info@luximis.com" class="contact-button">Напишете ни</a>
-            </div>
+        <div class="container contact-content">
+            <h2>За повече информация и поръчки</h2>
+            <a href="mailto:info@luximis.com" class="btn-primary large">НАПИШЕТЕ НИ</a>
+            <p class="contact-email">info@luximis.com</p>
         </div>
     </section>
 
@@ -97,7 +126,7 @@
     </footer>
 
     <script>
-        function changeImage(elementId, newSrc) {
+        function changeModelImage(elementId, newSrc) {
             document.getElementById(elementId).src = newSrc;
         }
 
