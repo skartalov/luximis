@@ -12,108 +12,95 @@
         <div class="container navbar-content">
             <div class="logo">LUXIMIS</div>
             <ul class="nav-links">
-                <li><a href="#home">НАЧАЛО</a></li>
-                <li><a href="#model1">MODEL 1</a></li>
-                <li><a href="#model2">MODEL 2</a></li>
+                <li><a href="index.html">НАЧАЛО</a></li>
                 <li><a href="#contact">КОНТАКТ</a></li>
             </ul>
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-left">
-            <div class="breadcrumb">▸ LUXIMIS • ДИЗАЙНЕРСКИ ТЕЛА • LOFT</div>
-            <h1 class="hero-title">Осветителни тела, <span class="accent">които превръщат идеите в прецизен продукт</span>.</h1>
-            <div class="hero-description">
-                <p>Проектираме и производиме дизайнерски осветителни тела в индустриален LOFT стил — за малки работилници и ателиета, и за индустриални производствени линии. Стабилна механика, модерна електроника, интуитивен софтуер.</p>
+    <!-- Main Content -->
+    <div id="home-page" class="page active">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <p class="hero-text">Дизайнерски осветителни тела в индустриал/лофт стил, внимателно изработени ръчно от шлайфана стомана.</p>
             </div>
-            <div class="hero-buttons">
-                <a href="#model1" class="btn-primary">РАЗГЛЕДАЙ ПОВЕЧЕ</a>
-                <a href="#contact" class="btn-secondary">СВЪРЖИ СЕ</a>
-            </div>
-            <div class="hero-specs">
-                <div class="spec">1500 × 1200 MM</div>
-                <div class="spec">XYZ</div>
-                <div class="spec">45W</div>
-            </div>
-        </div>
-        <div class="hero-right">
-            <img src="images/products/model2-3.png" alt="LUXIMIS Model 2 Featured">
-        </div>
-    </section>
 
-    <!-- Model 1 Section -->
-    <section id="model1" class="model-section">
-        <div class="model-container">
-            <div class="model-left">
-                <img src="images/products/model1-1.png" alt="LUXIMIS Model 1">
-            </div>
-            <div class="model-right">
-                <div class="breadcrumb">▸ МОДЕЛ 1</div>
-                <h2 class="model-title">Model <span class="accent">1</span></h2>
-                <p class="model-description">Класична елегантна форма за помещения с индустриален дизайн. Идеална за офиси, артистични студия и модерни жилища.</p>
-                <div class="model-features">
-                    <div class="feature-item">
-                        <span class="feature-label">ДИЗАЙН</span>
-                        <span class="feature-value">Брутално минималистичен</span>
-                    </div>
-                    <div class="feature-item">
-                        <span class="feature-label">МОНТАЖ</span>
-                        <span class="feature-value">Таванов или стенен</span>
-                    </div>
-                    <div class="feature-item">
-                        <span class="feature-label">МАТЕРИАЛ</span>
-                        <span class="feature-value">Метал + индустриално стъкло</span>
+            <!-- Models Grid -->
+            <section class="models-showcase">
+                <div class="model-card" onclick="openModel(1)">
+                    <img src="images/products/model1-2.png" alt="Model 1">
+                    <div class="model-overlay">
+                        <h3>Model 1</h3>
                     </div>
                 </div>
-                <div class="gallery-thumbs-model">
-                    <img src="images/products/model1-1.png" alt="Model 1-1" onclick="changeModelImage('model1-main', this.src)">
-                    <img src="images/products/model1-2.png" alt="Model 1-2" onclick="changeModelImage('model1-main', this.src)">
-                    <img src="images/products/model1-3.png" alt="Model 1-3" onclick="changeModelImage('model1-main', this.src)">
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- Model 2 Section -->
-    <section id="model2" class="model-section alternate">
-        <div class="model-container">
-            <div class="model-left">
-                <img src="images/products/model2-1.png" alt="LUXIMIS Model 2">
-            </div>
-            <div class="model-right">
-                <div class="breadcrumb">▸ МОДЕЛ 2</div>
-                <h2 class="model-title">Model <span class="accent">2</span></h2>
-                <p class="model-description">Авангарден геометричен дизайн за съвременни интериори. Перфектна за галерии, лобита и експериментални пространства.</p>
-                <div class="model-features">
-                    <div class="feature-item">
-                        <span class="feature-label">ДИЗАЙН</span>
-                        <span class="feature-value">Авангарден геометричен</span>
-                    </div>
-                    <div class="feature-item">
-                        <span class="feature-label">МОНТАЖ</span>
-                        <span class="feature-value">Таванов, стенен или подов</span>
-                    </div>
-                    <div class="feature-item">
-                        <span class="feature-label">МАТЕРИАЛ</span>
-                        <span class="feature-value">Метал + специално стъкло</span>
+                <div class="model-card" onclick="openModel(2)">
+                    <img src="images/products/model2-2.png" alt="Model 2">
+                    <div class="model-overlay">
+                        <h3>Model 2</h3>
                     </div>
                 </div>
-                <div class="gallery-thumbs-model">
-                    <img src="images/products/model2-1.png" alt="Model 2-1" onclick="changeModelImage('model2-main', this.src)">
-                    <img src="images/products/model2-2.png" alt="Model 2-2" onclick="changeModelImage('model2-main', this.src)">
-                    <img src="images/products/model2-3.png" alt="Model 2-3" onclick="changeModelImage('model2-main', this.src)">
+            </section>
+        </section>
+    </div>
+
+    <!-- Model 1 Detail Page -->
+    <div id="model1-page" class="page">
+        <section class="model-detail">
+            <div class="model-header">
+                <a href="javascript:showPage('home-page')" class="back-link">← Назад</a>
+                <h2>Model 1</h2>
+            </div>
+
+            <div class="model-gallery">
+                <div class="gallery-main">
+                    <img id="model1-main" src="images/products/model1-1.png" alt="Model 1">
+                </div>
+                <div class="gallery-thumbs">
+                    <img src="images/products/model1-1.png" alt="Model 1-1" onclick="changeImage('model1-main', this.src)">
+                    <img src="images/products/model1-2.png" alt="Model 1-2" onclick="changeImage('model1-main', this.src)">
+                    <img src="images/products/model1-3.png" alt="Model 1-3" onclick="changeImage('model1-main', this.src)">
                 </div>
             </div>
-        </div>
-    </section>
+
+            <div class="model-info">
+                <p>Класична елегантна форма за помещения с индустриален дизайн.</p>
+                <p>Идеална за офиси, артистични студия и модерни жилища.</p>
+            </div>
+        </section>
+    </div>
+
+    <!-- Model 2 Detail Page -->
+    <div id="model2-page" class="page">
+        <section class="model-detail">
+            <div class="model-header">
+                <a href="javascript:showPage('home-page')" class="back-link">← Назад</a>
+                <h2>Model 2</h2>
+            </div>
+
+            <div class="model-gallery">
+                <div class="gallery-main">
+                    <img id="model2-main" src="images/products/model2-1.png" alt="Model 2">
+                </div>
+                <div class="gallery-thumbs">
+                    <img src="images/products/model2-1.png" alt="Model 2-1" onclick="changeImage('model2-main', this.src)">
+                    <img src="images/products/model2-2.png" alt="Model 2-2" onclick="changeImage('model2-main', this.src)">
+                    <img src="images/products/model2-3.png" alt="Model 2-3" onclick="changeImage('model2-main', this.src)">
+                </div>
+            </div>
+
+            <div class="model-info">
+                <p>Авангарден геометричен дизайн за съвременни интериори.</p>
+                <p>Перфектна за галерии, лобита и експериментални пространства.</p>
+            </div>
+        </section>
+    </div>
 
     <!-- Contact Section -->
     <section id="contact" class="contact">
         <div class="container contact-content">
             <h2>Свържете се с нас</h2>
-            <p class="contact-subtitle">Имаме Viber, WhatsApp и Telegram</p>
             
             <div class="contact-info">
                 <div class="contact-item">
@@ -124,27 +111,6 @@
                     <span class="contact-label">Телефон:</span>
                     <a href="tel:+359888600595" class="contact-link">+359 888 600 595</a>
                 </div>
-            </div>
-
-            <div class="messaging-buttons">
-                <a href="https://wa.me/359888600595" target="_blank" class="msg-btn whatsapp" title="WhatsApp">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.67-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.076 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421-7.403h-.004a9.87 9.87 0 00-4.95 1.254c-1.526.925-2.783 2.336-3.521 4.098-.338.888-.529 1.869-.529 2.966 0 1.1.191 2.08.529 2.968.738 1.762 1.995 3.173 3.521 4.098 1.526.925 3.364 1.433 5.408 1.433 1.058 0 2.08-.195 3.038-.575 1.962-.794 3.638-2.267 4.787-4.146.556-1.014.908-2.169 1.028-3.401.052-.535.052-1.095 0-1.634-.119-1.231-.471-2.388-1.028-3.4-1.148-1.878-2.825-3.35-4.787-4.146-.958-.38-1.98-.575-3.038-.575z"/>
-                    </svg>
-                    WhatsApp
-                </a>
-                <a href="viber://contact?number=%2B359888600595" class="msg-btn viber" title="Viber">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm3.5-9c.83 0 1.5-.67 1.5-1.5S16.33 8 15.5 8 14 8.67 14 9.5s.67 1.5 1.5 1.5zm-7 0c.83 0 1.5-.67 1.5-1.5S9.33 8 8.5 8 7 8.67 7 9.5 7.67 11 8.5 11zm3.5 6.5c2.33 0 4.31-1.46 5.11-3.5H6.89c.8 2.04 2.78 3.5 5.11 3.5z"/>
-                    </svg>
-                    Viber
-                </a>
-                <a href="https://t.me/+359888600595" target="_blank" class="msg-btn telegram" title="Telegram">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1.01-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.59-1.38-.95-2.23-1.52-.99-.65-.35-1.01.22-1.6.15-.16 2.75-2.52 2.8-2.74.01-.03.01-.15-.07-.21-.08-.06-.2-.04-.28-.02-.12.02-2.07 1.31-5.86 3.88-.55.37-1.05.55-1.5.54-.49-.01-1.44-.28-2.15-.51-.87-.29-1.56-.44-1.5-.94.03-.33.56-.67 1.53-1.03 6.02-2.64 10.04-4.38 12.07-5.26.57-.24 1.08-.37 1.48-.37.38 0 .72.1.98.29.22.15.37.38.4.64z"/>
-                    </svg>
-                    Telegram
-                </a>
             </div>
 
             <a href="mailto:luximis@abv.bg" class="btn-primary">ИЗПРАТИ ЗАПИТВАНЕ</a>
@@ -159,20 +125,23 @@
     </footer>
 
     <script>
-        function changeModelImage(elementId, newSrc) {
-            document.getElementById(elementId).src = newSrc;
+        // Page Navigation
+        function showPage(pageId) {
+            document.querySelectorAll('.page').forEach(page => {
+                page.classList.remove('active');
+            });
+            document.getElementById(pageId).classList.add('active');
+            window.scrollTo(0, 0);
         }
 
-        // Smooth scroll for navigation links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    target.scrollIntoView({ behavior: 'smooth' });
-                }
-            });
-        });
+        function openModel(modelNumber) {
+            showPage(`model${modelNumber}-page`);
+        }
+
+        // Image Gallery
+        function changeImage(elementId, newSrc) {
+            document.getElementById(elementId).src = newSrc;
+        }
     </script>
 </body>
 </html>
