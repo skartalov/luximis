@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="bg">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LUXIMIS - Industrial Light Fixtures</title>
+    <title>LUXIMIS - Дизайнерски Осветителни Тела LOFT</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -12,10 +12,10 @@
         <div class="container">
             <div class="logo">LUXIMIS</div>
             <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#products">Products</a></li>
-                <li><a href="#features">Features</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li><a href="#home">Начало</a></li>
+                <li><a href="#about">За нас</a></li>
+                <li><a href="#products">Колекция</a></li>
+                <li><a href="#contact">Контакт</a></li>
             </ul>
         </div>
     </nav>
@@ -24,41 +24,119 @@
     <section id="home" class="hero">
         <div class="hero-content">
             <h1>LUXIMIS</h1>
-            <p class="subtitle">Premium Industrial Light Fixtures</p>
-            <p class="tagline">Crafted with precision. Designed to inspire.</p>
-            <button class="cta-button" onclick="document.getElementById('products').scrollIntoView({behavior: 'smooth'})">Explore Products</button>
+            <p class="subtitle">Дизайнерски Осветителни Тела</p>
+            <p class="tagline">Индустриален LOFT стил • Премиум Качество • Съвършен Дизайн</p>
+            <button class="cta-button" onclick="document.getElementById('products').scrollIntoView({behavior: 'smooth'})">Разгледай Колекцията</button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>За LUXIMIS</h2>
+            <div class="about-content">
+                <p>
+                    LUXIMIS е синоним на дизайнерските осветителни тела в индустриален LOFT стил. 
+                    Всяко осветително тяло е създадено с внимание към детайлите и премиум качество, 
+                    предназначено да превърне всяко пространство в произведение на изкуството.
+                </p>
+                <p>
+                    Нашите осветители съчетават брутална естетика на индустриалния стил с авангардния дизайн, 
+                    създавайки уникална атмосфера в жилища, офиси и търговски пространства.
+                </p>
+                <div class="features-highlight">
+                    <div class="highlight-item">
+                        <span class="icon">🎨</span>
+                        <span class="text">Авангарден Дизайн</span>
+                    </div>
+                    <div class="highlight-item">
+                        <span class="icon">⚡</span>
+                        <span class="text">LED Технология</span>
+                    </div>
+                    <div class="highlight-item">
+                        <span class="icon">🏗️</span>
+                        <span class="text">Индустриален LOFT</span>
+                    </div>
+                    <div class="highlight-item">
+                        <span class="icon">✨</span>
+                        <span class="text">Премиум Материали</span>
+                    </div>
+                </div>
+            </div>
         </div>
     </section>
 
     <!-- Products Section -->
     <section id="products" class="products">
         <div class="container">
-            <h2>Our Collection</h2>
-            <div class="products-grid">
-                <div class="product-card">
-                    <div class="product-image" style="background: linear-gradient(135deg, #2d2d2d 0%, #1a1a1a 100%);"></div>
-                    <h3>Industrial Pendant</h3>
-                    <p>Sleek steel construction with adjustable height. Perfect for modern workspaces.</p>
-                    <span class="price">$249</span>
+            <h2>Наша Колекция</h2>
+            <p class="section-subtitle">Всеки модел е уникален и изразява индивидуалния стил на индустриалния дизайн</p>
+
+            <!-- Model 1 -->
+            <div class="product-model">
+                <div class="model-header">
+                    <h3>Модел 1 - Классически LOFT Pendant</h3>
+                    <p class="model-description">
+                        Елегантна и функционална визия. Този модел е идеален за офиси, кухни и хол пространства. 
+                        Съчетава строгата линия на индустриалния стил с модерния дизайн.
+                    </p>
                 </div>
-                <div class="product-card">
-                    <div class="product-image" style="background: linear-gradient(135deg, #3a3a3a 0%, #2d2d2d 100%);"></div>
-                    <h3>Track Lighting System</h3>
-                    <p>Flexible track system with rotating heads. Ideal for galleries and retail spaces.</p>
-                    <span class="price">$399</span>
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="images/products/model1-1.png" alt="Модел 1 - Изглед 1">
+                        <span class="gallery-label">Технически Чертеж</span>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/products/model1-2.png" alt="Модел 1 - Изглед 2">
+                        <span class="gallery-label">Офис Инсталация</span>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/products/model1-3.png" alt="Модел 1 - Изглед 3">
+                        <span class="gallery-label">Технически Чертеж</span>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/products/model1-4.png" alt="Модел 1 - Изглед 4">
+                        <span class="gallery-label">Детайлен Дизайн</span>
+                    </div>
                 </div>
-                <div class="product-card">
-                    <div class="product-image" style="background: linear-gradient(135deg, #2d2d2d 0%, #1f1f1f 100%);"></div>
-                    <h3>Wall Mount Fixture</h3>
-                    <p>Minimalist design with premium brass accents. Adds industrial charm to any room.</p>
-                    <span class="price">$179</span>
+            </div>
+
+            <!-- Model 2 -->
+            <div class="product-model">
+                <div class="model-header">
+                    <h3>Модел 2 - Linear LOFT Strip</h3>
+                    <p class="model-description">
+                        Линеарен и минималистичен дизайн. Перфектен за дълги работни плотове, кухненски остров 
+                        или декоративно осветление на архитектурни елементи. Пълна интеграция с индустриално пространство.
+                    </p>
                 </div>
-                <div class="product-card">
-                    <div class="product-image" style="background: linear-gradient(135deg, #3a3a3a 0%, #252525 100%);"></div>
-                    <h3>Floor Lamp Pro</h3>
-                    <p>Heavy-duty construction with articulating arm. Professional-grade lighting solution.</p>
-                    <span class="price">$299</span>
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="images/products/model2-1.png" alt="Модел 2 - Изглед 1">
+                        <span class="gallery-label">Технически Чертеж</span>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/products/model2-2.png" alt="Модел 2 - Изглед 2">
+                        <span class="gallery-label">Кафене LOFT</span>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/products/model2-3.png" alt="Модел 2 - Изглед 3">
+                        <span class="gallery-label">Интимна Настройка</span>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/products/model2-4.png" alt="Модел 2 - Изглед 4">
+                        <span class="gallery-label">Намален Поглед</span>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/products/model2-5.png" alt="Модел 2 - Изглед 5">
+                        <span class="gallery-label">LOFT Индустриален Пространство</span>
+                    </div>
                 </div>
+            </div>
+
+            <!-- Future Models Placeholder -->
+            <div class="coming-soon">
+                <p>🔜 Още модели идват скоро...</p>
             </div>
         </div>
     </section>
@@ -66,27 +144,27 @@
     <!-- Features Section -->
     <section id="features" class="features">
         <div class="container">
-            <h2>Why Choose LUXIMIS?</h2>
+            <h2>Защо Да Изберете LUXIMIS?</h2>
             <div class="features-grid">
                 <div class="feature-item">
-                    <div class="feature-icon">⚙️</div>
-                    <h3>Premium Craftsmanship</h3>
-                    <p>Each fixture is handcrafted with attention to detail using high-quality materials.</p>
+                    <div class="feature-icon">🎨</div>
+                    <h3>Дизайнерско Мастерство</h3>
+                    <p>Всяко осветително тяло е създадено от опитни дизайнери с дълбоко разбиране на LOFT естетиката.</p>
                 </div>
                 <div class="feature-item">
                     <div class="feature-icon">💡</div>
-                    <h3>Energy Efficient</h3>
-                    <p>Compatible with LED technology for reduced energy consumption and longevity.</p>
+                    <h3>LED Енергия</h3>
+                    <p>Съвместими с модерната LED технология за намалена консумация на енергия и дълга жизненост.</p>
                 </div>
                 <div class="feature-item">
                     <div class="feature-icon">🔧</div>
-                    <h3>Easy Installation</h3>
-                    <p>Simple mounting systems and clear instructions for quick, hassle-free setup.</p>
+                    <h3>Лесна Монтаж</h3>
+                    <p>Прости монтажни системи и подробни инструкции за бърза и безпроблемна инсталация.</p>
                 </div>
                 <div class="feature-item">
-                    <div class="feature-icon">🛡️</div>
-                    <h3>5-Year Warranty</h3>
-                    <p>Comprehensive warranty coverage and dedicated customer support included.</p>
+                    <div class="feature-icon">⭐</div>
+                    <h3>5 Години Гаранция</h3>
+                    <p>Всеобхватна гарантия и професионална подкрепа от нашия отдел. Вашето доверие е наша приоритет.</p>
                 </div>
             </div>
         </div>
@@ -95,11 +173,11 @@
     <!-- Contact Section -->
     <section id="contact" class="contact">
         <div class="container">
-            <h2>Get In Touch</h2>
-            <p>Interested in our products? Contact us for wholesale inquiries, custom orders, or more information.</p>
+            <h2>Свържете се с Нас</h2>
+            <p>Интересувате се от нашите осветители? Свържете се за поръчки, индивидуални решения или повече информация.</p>
             <div class="contact-info">
                 <p><strong>Email:</strong> <a href="mailto:info@luximis.com">info@luximis.com</a></p>
-                <p><strong>Phone:</strong> <a href="tel:+1234567890">+1 (234) 567-890</a></p>
+                <p><strong>Телефон:</strong> <a href="tel:+1234567890">+1 (234) 567-890</a></p>
             </div>
         </div>
     </section>
@@ -107,7 +185,7 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2026 LUXIMIS. All rights reserved. Industrial light fixtures crafted with precision.</p>
+            <p>&copy; 2026 LUXIMIS. Всички права запазени. Дизайнерски осветители в индустриален LOFT стил.</p>
         </div>
     </footer>
 </body>

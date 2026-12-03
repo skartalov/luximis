@@ -1,71 +1,104 @@
-# LUXIMIS - Industrial Light Fixtures
+# LUXIMIS - Дизайнерски Осветителни Тела LOFT
 
-Professional advertising website for LUXIMIS handcrafted industrial light fixtures.
+Професионален уебсайт за реклама и продажба на LUXIMIS - дизайнерски осветителни тела в индустриален LOFT стил.
 
-## Features
+## Характеристики
 
-- **Responsive Design**: Works seamlessly on desktop, tablet, and mobile devices
-- **Product Showcase**: Elegant presentation of your light fixture collection
-- **Professional Styling**: Modern industrial aesthetic with premium color scheme
-- **Easy Customization**: Simple HTML and CSS structure for easy updates
+- **Адаптивен Дизайн**: Перфектно работи на десктоп, таблет и мобилни устройства
+- **Галерия на Продукти**: Елегантна презентация на осветителните тела с множество снимки
+- **Индустриален Стил**: Модерен LOFT дизайн с премиум цветова гама
+- **Лесна Поддръжка**: Проста HTML и CSS структура за лесно актуализиране
+- **Скалируема Структура**: Готова за добавяне на нови модели
 
-## Project Structure
+## Структура на Проекта
 
-- `index.html` - Main website page
-- `styles.css` - Styling and responsive design
-- `README.md` - Project documentation
+```
+├── index.html          # Главна страница
+├── styles.css          # CSS стилове и адаптивен дизайн
+├── README.md          # Този файл
+└── images/
+    └── products/      # Снимки на продуктите
+        ├── model1-1.png до model1-4.png   # Модел 1
+        └── model2-1.png до model2-5.png   # Модел 2
+```
 
-## Sections
+## Секции на Сайта
 
-1. **Navigation** - Easy access to all sections
-2. **Hero Section** - Eye-catching landing area
-3. **Products** - Showcase of featured light fixtures
-4. **Features** - Key benefits and selling points
-5. **Contact** - Contact information and inquiries
+1. **Навигация** - Лесен достъп до всички секции
+2. **Герой Секция** - Впечатляващо начално съдържание
+3. **За Нас** - Информация за LUXIMIS и индустриалния LOFT стил
+4. **Колекция** - Подробна презентация на всеки модел с галерии
+5. **Характеристики** - Ключовите предимства и продажни точки
+6. **Контакт** - Информация за контакт и справки
+7. **Подвал** - Информация за авторските права
 
-## Setup Instructions
+## Инструкции за Настройка
 
-### Local Development
-1. Clone this repository
-2. Open `index.html` in your web browser
-3. No build process required - it's pure HTML and CSS!
+### Локално Развитие
+1. Клонирайте хранилището
+2. Отворете `index.html` в браузъра
+3. Не е необходим процес на изграждане - чист HTML и CSS!
 
-### GitHub Pages Hosting
-1. Create a GitHub repository named `luximis`
-2. Push these files to the repository
-3. Enable GitHub Pages in repository settings
-4. Your site will be live at `https://<username>.github.io/luximis`
+### Хостване на GitHub Pages
+1. Създайте хранилище на GitHub с име `luximis`
+2. Пушнете тези файлове в хранилището
+3. Включете GitHub Pages в настройките на хранилището
+4. Вашият сайт ще е достъпен на `https://<username>.github.io/luximis`
 
-## Customization
+## Как да Добавите Нови Модели
 
-### Update Product Information
-Edit the product cards in the `Products Section` of `index.html`:
-- Change product names and descriptions
-- Update prices
-- Modify product images (add image URLs or update gradients)
+1. **Добавете Снимките**: Копирайте новите снимки в папката `images/products/` със следното наименование:
+   - `model3-1.png`, `model3-2.png`, и т.н.
 
-### Update Contact Details
-In the `Contact Section`, update:
-- Email address
-- Phone number
+2. **Редактирайте index.html**: Добавете нова `product-model` секция преди `coming-soon`:
 
-### Modify Colors
-In `styles.css`, update the color variables:
-- `#ffd700` - Gold accent color
-- `#1a1a1a` - Dark background
-- `#2d2d2d` - Medium dark background
+```html
+<!-- Model 3 -->
+<div class="product-model">
+    <div class="model-header">
+        <h3>Модел 3 - Описание</h3>
+        <p class="model-description">
+            Описание на новия модел...
+        </p>
+    </div>
+    <div class="gallery-grid">
+        <div class="gallery-item">
+            <img src="images/products/model3-1.png" alt="Модел 3 - Изглед 1">
+            <span class="gallery-label">Описание</span>
+        </div>
+        <!-- Добавете повече изображения според необходимостта -->
+    </div>
+</div>
+```
 
-## Browser Support
+## Персонализация
 
-- Chrome (latest)
-- Firefox (latest)
-- Safari (latest)
-- Edge (latest)
+### Обновете Информацията за Продукта
+Редактирайте заглавията, описанията и етикетите в секцията "Колекция" на `index.html`.
 
-## License
+### Обновете Контактните Данни
+В секцията "Контакт" обновете:
+- Email адреса
+- Телефонния номер
 
-© 2026 LUXIMIS. All rights reserved.
+### Променете Цветовете
+В `styles.css` обновете цветовите променливи:
+- `#ffd700` - Злато (акцентен цвят)
+- `#1a1a1a` - Тъмен фон
+- `#2d2d2d` - Средно тъмен фон
+
+## Поддръжка на Браузъри
+
+- Chrome (последна версия)
+- Firefox (последна версия)
+- Safari (последна версия)
+- Edge (последна версия)
+
+## Лиценз
+
+© 2026 LUXIMIS. Всички права запазени.
 
 ---
 
-For more information about deploying to GitHub Pages, visit: https://docs.github.com/en/pages
+За повече информация относно внедряването на GitHub Pages, посетете: https://docs.github.com/en/pages
+
