@@ -259,6 +259,7 @@ body {
 }
 
 .buy-button {
+    display: inline-block;
     background: #ff6b35;
     color: #fff;
     padding: 15px 40px;
@@ -269,6 +270,7 @@ body {
     cursor: pointer;
     transition: all 0.3s ease;
     text-transform: uppercase;
+    text-decoration: none;
 }
 
 .buy-button:hover {
