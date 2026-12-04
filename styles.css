@@ -271,6 +271,7 @@ body {
     transition: all 0.3s ease;
     text-transform: uppercase;
     text-decoration: none;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 .buy-button:hover {
