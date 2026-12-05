@@ -1,0 +1,7 @@
+# Robots.txt for LUXIMIS
+User-agent: *
+Allow: /
+Disallow: /images/
+
+# Sitemap location
+Sitemap: https://luximis.com/sitemap.xml
